@@ -77,8 +77,5 @@ Detailed `@src` structure (important files and responsibilities):
 - Follow Java conventions and existing package layout.
 - Run `mvn test` before submitting.
 
-## License
-Add your license to `LICENSE` and mention it here (e.g., MIT).  
-If none, add a `LICENSE` file and update this section.
 
 
