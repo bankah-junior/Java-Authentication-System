@@ -1,0 +1,7 @@
+[
+{"userId":"b826107f-98e4-49bb-b03d-f862ad2549ed", "username":"Tony Bekoe", "password":"$2a$12$AfcrrBDCJSYf/ZuXsxQDxe3GbbcM61tQV1ivikp/r/QLDXl56gTe.", "email":"tony@gmail.com", "role":"USER"},
+{"userId":"b33af2d1-42d4-4cf7-b609-6c545afc840f", "username":"Bankah Anthoy", "password":"$2a$12$IHjsh.TS6KnnQTHpZvMFcuJEH74DO9ULoO3Zc47UDxhz0r/HOEHMi", "email":"bankah@gmail.com", "role":"ADMIN"},
+{"userId":"a84d8205-0cbd-4eae-9ac7-692ba8190daa", "username":"Charlie Brown", "password":"$2a$12$XutpQhhRYNskIe/9NnNbQeeeREV0E3hgn0dGkNGVN/z1XmXk59INK", "email":"charlie.brown@gmail.com", "role":"USER"},
+{"userId":"7830296e-3273-414c-a581-60e0849bda87", "username":"Bob Smith", "password":"$2a$12$YfHO.M7wKSU4ItCJUhjqMuL1lMM61z6MWzPCfwAyyOLp0xMFSPkqS", "email":"bob.smith@gmail.com", "role":"USER"},
+{"userId":"5199e2ce-93a2-4a53-908a-f62bbea06c7f", "username":"Alice Johnson", "password":"$2a$12$o7Qt76cfCVOsmzxOOjJh4.OHR2Fd3BO9uyMtqRGDazZlJzTlKdvnG", "email":"alice.johnson@gmail.com", "role":"USER"}
+]
